@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-nenkmaulana98-ops-one-line-the-funnies-20261214-jf5h",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One line: the funniest excuse for being late.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
